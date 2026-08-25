@@ -1,0 +1,9 @@
+Downloads/*
+!Downloads/.gitkeep
+data/aria2.session*
+data/aria2.log*
+data/aria2.old.log*
+data/dht*.dat*
+*.tmp
+*.aria2
+*.crdownload
