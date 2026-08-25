@@ -23,7 +23,7 @@ Features 128-stream multi-threading, 4 GB dynamic RAM cache buffer, direct NVMe 
 Extract the download_aria2 folder to any directory or USB drive.
 
 ### 2. Launch
-Double-click ria2.bat.
+Double-click Aria2.bat.
 
 - Hardware auto-detection configures RAM cache, CPU thread limits, and network adapters.
 - Starts the background daemon.
@@ -33,20 +33,20 @@ Double-click ria2.bat.
 
 ## Command Line and Menu Options
 
-Execute ria2.bat with any of the following arguments:
+Execute Aria2.bat with any of the following arguments:
 
 | Command | Action |
 |:---|:---|
-| ria2.bat | 1-Click Master Launch (Starts daemon and opens AriaNg Web UI) |
-| ria2.bat turbo | Single-Task Turbo Queue (Allocates 100% bandwidth to 1 file at a time) |
-| ria2.bat boost | Windows Network Optimizer (TCP kernel and Wi-Fi 6 hardware tuning) |
-| ria2.bat trackers | Update Trackers (Refreshes 580+ public BitTorrent trackers live) |
-| ria2.bat status | Live Status (Shows active speeds, RAM usage, and queue summary) |
-| ria2.bat watch | CLI Live Dashboard (Real-time terminal dashboard with auto-refresh) |
-| ria2.bat diag | 7-Point Diagnostic (Tests binary, RPC, port, and config integrity) |
-| ria2.bat startup | Toggle Windows Startup (Auto-launches aria2 quietly on boot) |
-| ria2.bat stop | Graceful Shutdown (Flushes RAM to disk and saves active queue) |
-| ria2.bat menu | Interactive CLI Menu (Access all tools in an interactive console) |
+| Aria2.bat | 1-Click Master Launch (Starts daemon and opens AriaNg Web UI) |
+| Aria2.bat turbo | Single-Task Turbo Queue (Allocates 100% bandwidth to 1 file at a time) |
+| Aria2.bat boost | Windows Network Optimizer (TCP kernel and Wi-Fi 6 hardware tuning) |
+| Aria2.bat trackers | Update Trackers (Refreshes 580+ public BitTorrent trackers live) |
+| Aria2.bat status | Live Status (Shows active speeds, RAM usage, and queue summary) |
+| Aria2.bat watch | CLI Live Dashboard (Real-time terminal dashboard with auto-refresh) |
+| Aria2.bat diag | 7-Point Diagnostic (Tests binary, RPC, port, and config integrity) |
+| Aria2.bat startup | Toggle Windows Startup (Auto-launches aria2 quietly on boot) |
+| Aria2.bat stop | Graceful Shutdown (Flushes RAM to disk and saves active queue) |
+| Aria2.bat menu | Interactive CLI Menu (Access all tools in an interactive console) |
 
 ---
 
@@ -56,14 +56,14 @@ To combine two network adapters for aggregate throughput:
 
 1. Connect the primary adapter (e.g. Intel Wi-Fi 6) to 5 GHz Wi-Fi or Ethernet.
 2. Connect the secondary adapter (e.g. USB Wi-Fi adapter or Phone 5G Hotspot) to 2.4 GHz Wi-Fi or mobile data.
-3. Launch ria2.bat.
+3. Launch Aria2.bat.
 4. The engine detects both IP addresses and binds connections across both physical interfaces simultaneously.
 
 ---
 
 ## Performance Tuning Tips
 
-1. **Run Network Optimizer (Admin)**: Run ria2.bat boost to configure 8 MB TCP window scaling, Receive-Side Scaling (RSS), and Wi-Fi 6 throughput booster.
+1. **Run Network Optimizer (Admin)**: Run Aria2.bat boost to configure 8 MB TCP window scaling, Receive-Side Scaling (RSS), and Wi-Fi 6 throughput booster.
 2. **Use 5 GHz Wi-Fi**: Set router channel width to 80 MHz or 160 MHz for 1,200 Mbps wireless link rates.
 3. **Use Gigabit Ethernet**: Connect via Cat6 LAN cable for full-duplex 1,000 Mbps line saturation.
 
@@ -84,7 +84,7 @@ download_aria2/
 |   -- .gitkeep
 -- data/
     |-- aria2.conf
-    |-- aria2.session
+        |-- aria2.session
     -- trackers.txt
 `
 
@@ -92,8 +92,7 @@ download_aria2/
 
 ## License and Credits
 
-- **Core Engine**: ria2 (GPLv2) and 	asy5kg/aria2-connection-unlocked
+- **Core Engine**: Aria2 (GPLv2) and 	asy5kg/aria2-connection-unlocked
 - **Web Interface**: AriaNg by mayswind (MIT License)
 - **Trackers**: Aggregated from TrackersListCollection, 
-gosang, hezhijie0327, and 
-ewTrackon.
+gosang, hezhijie0327, and ewTrackon.
